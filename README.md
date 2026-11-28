@@ -144,12 +144,8 @@ Opens at http://localhost:8501
 2. Go to https://streamlit.io/cloud, sign in with GitHub and click **New app**.
 3. Choose the repo, set the main file to `app.py`, then **Deploy**.
 
-## 📝 Resume Description
+## 📝 Description
 > **US Music Chart Analytics Dashboard** – Python, pandas, Plotly, Streamlit
 > Cleaned and analysed 27,750 daily chart records; engineered KPIs (chart longevity, rank volatility, artist dominance); found that peak rank is the strongest driver of longevity and that singles outlast album tracks; built an interactive Streamlit dashboard and a 15-page research paper.
 
-## 🔮 Future Work
-Release-date data for time-to-peak analysis · survival analysis of chart life · joining stream counts to revenue · multi-country comparison.
 
-## 📄 License / Data
-Dataset provided for educational use (Unified Mentor project). Replace with your own licence if you publish the repository.
