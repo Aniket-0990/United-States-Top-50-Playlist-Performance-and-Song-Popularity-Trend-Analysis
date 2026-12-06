@@ -148,6 +148,3 @@ Opens at http://localhost:8501
 > **US Music Chart Analytics Dashboard** – Python, pandas, Plotly, Streamlit
 > Cleaned and analysed 27,750 daily chart records; engineered KPIs (chart longevity, rank volatility, artist dominance); found that peak rank is the strongest driver of longevity and that singles outlast album tracks; built an interactive Streamlit dashboard and a 15-page research paper.
 
-## Run Project link
-> Link - https://united-states-top-50-playlist-performance.streamlit.app/
-
